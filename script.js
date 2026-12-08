@@ -131,13 +131,13 @@ function getPolygon(piece) {
             [0, h]
         ];
 
-   } else if (piece.classList.contains("parallelogram")) {
+  } else if (piece.classList.contains("parallelogram")) {
 
     return [
-        [0, 0],
-        [w * 2 / 3, 0],
-        [w, h],
-        [w / 3, h]
+        [w / 2, 0],
+        [w, 0],
+        [w / 2, h],
+        [0, h]
     ];
 
     } else {
