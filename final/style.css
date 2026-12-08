@@ -1,0 +1,145 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 36px;
+    letter-spacing: 8px;
+}
+
+p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Main game area */
+
+#game-area {
+    position: relative;
+    width: 800px;
+    height: 450px;
+    margin: 30px auto;
+    background-color: #eae5db;
+    border-radius: 8px;
+}
+
+/* Puzzle base */
+
+#puzzle-base {
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    left: 480px;
+    top: 100px;
+    background-color: #fffdf8;
+    outline: 2px dashed #aaa;
+}
+
+/* General properties of puzzle pieces */
+
+.piece {
+    position: absolute;
+    cursor: grab;
+    user-select: none;
+    touch-action: none;
+}
+
+.piece:active {
+    cursor: grabbing;
+}
+
+/* Geometric shapes */
+
+.large-triangle {
+    width: 169.706px;
+    height: 169.706px;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.medium-triangle {
+    width: 120px;
+    height: 120px;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.small-triangle {
+    width: 84.853px;
+    height: 84.853px;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.square {
+    width: 84.853px;
+    height: 84.853px;
+}
+
+.parallelogram {
+    width: 180px;
+    height: 60px;
+    clip-path: polygon(33.333% 0, 100% 0, 66.667% 100%, 0 100%);
+}
+
+/* Initial positions and colors */
+
+#piece1 {
+    background-color: #c96d55;
+    left: 30px;
+    top: 30px;
+}
+
+#piece2 {
+    background-color: #72949b;
+    left: 220px;
+    top: 30px;
+}
+
+#piece3 {
+    background-color: #d6ab58;
+    left: 30px;
+    top: 220px;
+}
+
+#piece4 {
+    background-color: #879b75;
+    left: 160px;
+    top: 220px;
+}
+
+#piece5 {
+    background-color: #b49bbd;
+    left: 270px;
+    top: 220px;
+}
+
+#piece6 {
+    background-color: #dfa08b;
+    left: 30px;
+    top: 350px;
+}
+
+#piece7 {
+    background-color: #688baf;
+    left: 160px;
+    top: 350px;
+}
+
+/* Reset button */
+
+button {
+    padding: 12px 25px;
+    background-color: transparent;
+    border: 1px solid #999;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #ddd7cc;
+}

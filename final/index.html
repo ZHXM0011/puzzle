@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tangram Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>TANGRAM</h1>
+
+    <p>Drag the geometric pieces to play.</p>
+
+    <div id="game-area">
+
+        <!-- Puzzle base -->
+        <div id="puzzle-base"></div>
+
+        <!-- Seven geometric pieces -->
+        <div class="piece large-triangle" id="piece1"></div>
+        <div class="piece large-triangle" id="piece2"></div>
+        <div class="piece medium-triangle" id="piece3"></div>
+        <div class="piece small-triangle" id="piece4"></div>
+        <div class="piece small-triangle" id="piece5"></div>
+        <div class="piece square" id="piece6"></div>
+        <div class="piece parallelogram" id="piece7"></div>
+
+    </div>
+
+    <button id="reset-button">Reset Puzzle</button>
+
+    <script src="script.js"></script>
+<div id="rotation-controls">
+    <button disabled>Rotate Left</button>
+    <button disabled>Rotate Right</button>
+    <p>Rotation controls.</p>
+</div>
+
+<div id="completion-message">
+    Puzzle completion feedback.
+</div>
+</body>
+</html>
