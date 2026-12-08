@@ -100,8 +100,8 @@ p {
 }
 
 .parallelogram {
-    width: 127.279px;
-    height: 84.853px;
+    width: 180px;
+    height: 60px;
     clip-path: polygon(
         33.333333% 0,
         100% 0,
