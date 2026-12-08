@@ -1,4 +1,6 @@
 
+/* General page design */
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f5f1e8;
@@ -16,6 +18,17 @@ h1 {
 p {
     color: #777;
     font-size: 14px;
+}
+
+/* Game instructions */
+
+#instructions {
+    margin: 20px auto;
+    line-height: 1.5;
+}
+
+#instructions p {
+    margin: 5px;
 }
 
 /* Main game area */
@@ -48,10 +61,17 @@ p {
     cursor: grab;
     user-select: none;
     touch-action: none;
+    transform-origin: center;
 }
 
 .piece:active {
     cursor: grabbing;
+}
+
+/* Highlight the selected piece */
+
+.piece.selected {
+    filter: brightness(1.2);
 }
 
 /* Geometric shapes */
@@ -82,7 +102,12 @@ p {
 .parallelogram {
     width: 180px;
     height: 60px;
-    clip-path: polygon(33.333% 0, 100% 0, 66.667% 100%, 0 100%);
+    clip-path: polygon(
+        0 0,
+        66.6667% 0,
+        100% 100%,
+        33.3333% 100%
+    );
 }
 
 /* Initial positions and colors */
@@ -129,17 +154,61 @@ p {
     top: 350px;
 }
 
-/* Reset button */
+/* Game controls */
+
+#controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
 
 button {
     padding: 12px 25px;
     background-color: transparent;
+    color: #333;
     border: 1px solid #999;
     border-radius: 5px;
     cursor: pointer;
     font-size: 14px;
+    transition: background-color 0.2s;
 }
 
 button:hover {
     background-color: #ddd7cc;
+}
+
+button:active {
+    background-color: #cfc8bb;
+}
+
+/* Completion feedback */
+
+#completion-message {
+    font-size: 32px;
+    color: #879b75;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+#completion-message[hidden] {
+    display: none;
+}
+
+#completion-message:not([hidden]) {
+    animation: appear 0.8s ease;
+}
+
+/* Completion message animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }

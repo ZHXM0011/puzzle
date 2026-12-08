@@ -12,14 +12,26 @@
 
     <h1>TANGRAM</h1>
 
-    <p>Drag the geometric pieces to play.</p>
+    <p>Explore geometry through play.</p>
+
+    <!-- Game instructions -->
+
+    <div id="instructions">
+        <p>Drag the geometric pieces to move them.</p>
+        <p>Select a piece and press R or click Rotate to rotate it.</p>
+        <p>Arrange all seven pieces to form a square.</p>
+    </div>
+
+    <!-- Game area -->
 
     <div id="game-area">
 
         <!-- Puzzle base -->
+
         <div id="puzzle-base"></div>
 
         <!-- Seven geometric pieces -->
+
         <div class="piece large-triangle" id="piece1"></div>
         <div class="piece large-triangle" id="piece2"></div>
         <div class="piece medium-triangle" id="piece3"></div>
@@ -30,17 +42,22 @@
 
     </div>
 
-    <button id="reset-button">Reset Puzzle</button>
+    <!-- Game controls -->
+
+    <div id="controls">
+        <button id="rotate-button">Rotate 45°</button>
+        <button id="reset-button">Reset Puzzle</button>
+    </div>
+
+    <!-- Completion feedback -->
+
+    <h2 id="completion-message" hidden>
+        Puzzle Completed!
+    </h2>
+
+    <!-- Load JavaScript -->
 
     <script src="script.js"></script>
-<div id="rotation-controls">
-    <button disabled>Rotate Left</button>
-    <button disabled>Rotate Right</button>
-    <p>Rotation controls.</p>
-</div>
 
-<div id="completion-message">
-    Puzzle completion feedback.
-</div>
 </body>
 </html>
